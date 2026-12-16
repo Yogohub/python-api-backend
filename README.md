@@ -1,6 +1,6 @@
 # python-api-backend
 
-Small Python HTTP API for trying the TKI Office Cloud image build flow. It uses only the Python standard library, so the image build needs no package download.
+Small Python HTTP API for trying the TKI Office Cloud image build flow. Its base image comes from the internal Harbor mirror `10.60.40.30/base-images/python:3.12.16-slim-bookworm`; the app uses only the Python standard library, so the build needs no package download.
 
 ## Endpoints
 
